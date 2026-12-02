@@ -1,0 +1,6 @@
+{
+  "name": "StickerPop 3000 — Archivio 455 Clip Art PNG 3000×3000",
+  "description": "Catalogo completo con 455 clip art PNG trasparenti (formato 1:1, 3000x3000 px compatibile Canva) in 13 categorie italiane con esportazione TXT e JSON.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
